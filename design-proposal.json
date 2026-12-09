@@ -1,0 +1,13 @@
+{
+  "site": "padangbaiyoga",
+  "industry": "yoga-studio",
+  "style": { "primary": "#99 Mediterranean", "supporting": ["#46 Tactile / Textural"], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#79 Kinetic Grid Design"] },
+  "fonts": ["Amaranth"],
+  "palette": ["#2c3894", "#76b3b8"],
+  "hero": "asymmetric tile-grout mosaic: crossfading bay-view class photos left, live painted-tile square and indigo heading block right",
+  "sections": ["tile mosaic hero", "welcome with stacked photo pair and tile strip", "teal schedule board with day tiles", "teacher portrait medallion on tile field", "studio asymmetric gallery with lightbox", "student quotes over class photo", "about panorama with eco fact tiles", "contact map + directions + compact indigo footer"],
+  "motifs": ["hand-painted Sadus cement tiles from the bale floor", "4px tile-grout grid lines"],
+  "components": ["TileReveal", "TileSwap", "HeroCrossfade", "GalleryLightbox", "DayTile"],
+  "header": "sticky white bar, Amaranth indigo wordmark left, menu right",
+  "footer": "single indigo band: wordmark, menu, contact, copyright"
+}
